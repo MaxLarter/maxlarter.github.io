@@ -65,7 +65,7 @@ save and its good to output, so knit CVmake.Rmd
 to update website: (cmd in windows)
 cd to directory
 g:
-cd G:\Other computers\My Laptop\GitHub\maxlarter.github.io
+cd C:\Users\Maximilien\Documents\GitHub\maxlarter.github.io
 git pull
 git commit -a -m "commit message goes here"
 git push
