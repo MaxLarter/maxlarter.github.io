@@ -243,7 +243,7 @@ Maximilian Larter {#title}
 --------------------------------------------------------------------------------
 
 <h3>I am a plant ecophysiologist and an evolutionary biologist. <br/>
-My primary research interest is understanding how plants respond and adapt to their environment, especially under climate change. I study functional traits and key physiological processes, and use statistics and models to predict the impacts of climate change on the performance, survival, and future distributions of wild and cultivated species. </h3>
+My primary research interest is understanding how plants respond and adapt to their environment, especially under climate change. I study functional trait evolution to gain insights into key physiological functions, and predict the impacts of climate change on the performance, survival, and future distributions of wild and cultivated species. </h3>
 
 Research Experience {data-icon=laptop}
 --------------------------------------------------------------------------------
