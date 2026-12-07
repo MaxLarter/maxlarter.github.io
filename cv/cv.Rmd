@@ -148,8 +148,10 @@ fill_nas <- function(column){
 ```
 
 ```{r, include=FALSE}
+
 source("citation.R", local = knitr::knit_global())
 # or sys.source("your-script.R", envir = knitr::knit_global())
+
 ```
 
 ```{r, include=FALSE}
@@ -240,8 +242,10 @@ Main
 Maximilian Larter {#title}
 --------------------------------------------------------------------------------
 
-I am a plant ecophysiologist and an evolutionary biologist. <br/>
+
+I am a plant ecophysiologist and an evolutionary biologist.
 My primary research interest is understanding how plants respond and adapt to their environment, in particular in the current climate crisis. I study functional traits to gain insights into key physiological functions, and to predict the impacts of climate change on the performance, survival, and future distributions of wild and cultivated species.
+
 
 Research Experience {data-icon=laptop}
 --------------------------------------------------------------------------------
