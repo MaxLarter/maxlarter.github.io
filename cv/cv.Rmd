@@ -4,7 +4,7 @@ author: Maximilian Larter
 date: "`r Sys.Date()`"
 output:
   pagedown::html_resume:
-    css: ['styles.css']
+    css: ['resume', 'styles.css']
     # set it to true for a self-contained HTML page but it'll take longer to render
     self_contained: true
 ---

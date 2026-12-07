@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css?family=Montserrat|Playfair+Display&display=swap');
+/*@import url('https://fonts.googleapis.com/css?family=Montserrat|Playfair+Display&display=swap'); */
 
 /* Font stuffs */
 body{
@@ -6,6 +6,7 @@ body{
   font-weight: 300;
   line-height: 1.1;
   color: #444;
+  src: url('Montserrat-Regular.ttf') format('truetype');
 }
 
 strong {
@@ -16,6 +17,7 @@ h1, h2, h3{
   font-family: 'Playfair Display', serif;
   color: #000;
   font-weight:300;
+  src: url('PlayfairDisplay-Regular.ttf') format('truetype');
 }
 
 sup{

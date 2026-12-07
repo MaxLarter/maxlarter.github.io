@@ -4,7 +4,7 @@ author: Maximilian Larter
 date: "`r Sys.Date()`"
 output:
   pagedown::html_resume:
-    css: ['styles_short.css']
+    css: ['resume', 'styles_short.css']
     # set it to true for a self-contained HTML page but it'll take longer to render
     self_contained: true
 ---
@@ -242,8 +242,7 @@ Main
 Maximilian Larter {#title}
 --------------------------------------------------------------------------------
 
-<h3>I am a plant ecophysiologist and an evolutionary biologist. <br/>
-My primary research interest is understanding how plants respond and adapt to their environment, especially under climate change. I study functional trait evolution to gain insights into key physiological functions, and predict the impacts of climate change on the performance, survival, and future distributions of wild and cultivated species. </h3>
+<h3>I am a plant ecophysiologist and an evolutionary biologist. My research aims at understanding how plants respond and adapt to their environments. I study functional trait evolution to gain insights into key physiological functions, and predict the impacts of climate change on the performance, survival, and future distributions of species.</h3>
 
 Research Experience {data-icon=laptop}
 --------------------------------------------------------------------------------

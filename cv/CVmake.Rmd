@@ -52,6 +52,9 @@ pdfCVname<-paste0("CV_Maximilian Larter  EN - ",Sys.Date(),".pdf")
 pagedown::chrome_print("cv_priv.html", pdfCVname)
 pdfCVname2<-paste0("short_CV_Maximilian Larter  EN - ",Sys.Date(),".pdf")
 pagedown::chrome_print("cv_priv_short.html", pdfCVname2)
+
+
+
 ```
 
 
